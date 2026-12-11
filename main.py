@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "It works on my machine — so we shipped my laptop to production; "
+    "It works on my machine, so we shipped my laptop to production — "
     "flawless until IT reclaimed it at 3:07 a.m. for a mandatory update, "
-    "mid-demo, CEO watching."
+    "and production went with it."
 )
 
 
